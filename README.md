@@ -1,8 +1,3 @@
----
-
-### Telvision-with-contol
-
-```markdown
 # 📺 Television with Control
 
 ### Interactive TV Remote Control Interface
@@ -37,8 +32,13 @@ Built with **HTML**, **CSS**, and **JavaScript**.
 ```bash
 git clone https://github.com/Kamal-Apex/Telvision-with-contol.git
 
-#👨‍💻 Developer
+
+👨‍💻 Developer
 Kamal Apex
 Frontend Developer | Founder of TEAM APEX
 🔗 GitHub: Kamal-Apex
 🌐 Portfolio: kamalapex2024.vercel.app
+
+
+📜 License
+This project is open source and available under the MIT License.
