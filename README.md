@@ -1,4 +1,4 @@
-# 📺 Television with Control
+# 📺 TV-Remote-Control
 
 ### Interactive TV Remote Control Interface
 
