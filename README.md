@@ -32,6 +32,7 @@ Built with **HTML**, **CSS**, and **JavaScript**.
 ```bash
 git clone https://github.com/Kamal-Apex/Telvision-with-contol.git
 
+```bash
 
 👨‍💻 Developer
 Kamal Apex
