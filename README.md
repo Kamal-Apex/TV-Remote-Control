@@ -29,5 +29,10 @@ Built with **HTML**, **CSS**, and **JavaScript**.
 1. Clone the repository  
 2. Open `index.html` in your browser
 
-```bash
 git clone https://github.com/Kamal-Apex/Telvision-with-contol.git
+
+👨‍💻 Developer
+Kamal Apex
+Frontend Developer | Founder of TEAM APEX
+🔗 GitHub: Kamal-Apex
+🌐 Portfolio: https://kamalapex2024.vercel.app
